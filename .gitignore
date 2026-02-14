@@ -1,33 +1,7 @@
-# Dependencies
-node_modules/
-frontend/node_modules/
-backend/venv/
-__pycache__/
-
-# Generated files
-generated_images/
-outputs/
-uploads/
-backend/__pycache__/
-*.pyc
-*.pyo
-
-# Environment variables
+# .gitignore - tells Git what NOT to track
+.venv/
 .env
-.env.local
-.env.*.local
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS
+__pycache__/
+*.pyc               
 .DS_Store
-Thumbs.db
-
-# Build files
-frontend/build/
-dist/
+.idea/
